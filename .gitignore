@@ -1,0 +1,5 @@
+exemplometadata.txt
+docker/
+.env
+postgres_data/
+
